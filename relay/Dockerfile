@@ -4,7 +4,7 @@
 # Build stage. Runs on the builder's own architecture and cross-compiles, so
 # arm64 isn't built under emulation. Pinned by tag and index digest. Bump both
 # together, and keep the `go` line in go.mod on the same minor.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine3.24@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 
 WORKDIR /src
 
